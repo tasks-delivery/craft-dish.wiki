@@ -5,3 +5,8 @@
 # Orientation
 
  - An application should have an only vertical orientation.
+
+# Application icon
+
+ - An application should have a desktop icon.
+![default](https://user-images.githubusercontent.com/25455982/49671525-475c0580-fa79-11e8-82cd-09b600e1ef83.png)
