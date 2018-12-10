@@ -10,6 +10,6 @@ https://marvelapp.com/aaiee8h/screen/51106722/handoff
 | Selected Element| Navigate to| Pass data to next screen|
 | :-----------| :-------: | :--------|
 | Dishes - tab| Dish 4 | None |
-| Android back - button| Application close| None |
+| Android back - button| App close and work in background mode| None |
 | Ingredients - tab| Ingredient 1  | Navigation property |
 | Github link - button| Github issues in browser |  Url  |
