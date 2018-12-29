@@ -18,3 +18,9 @@ Requirements:
 | Save - button| Dish 3  (if dish name is unique) | Dish name and dish descr |
 | Save - button| Hint with error text (if dish name already exists) | Dish name and dish descr |
 | BackArrow - button| Dish 1 |  None |
+
+Additional description:
+For dish name field was added char calc element, please have a look below.
+
+![default](https://user-images.githubusercontent.com/25455982/50542094-23e23180-0bc5-11e9-8c64-7b599cbe2443.png)
+
