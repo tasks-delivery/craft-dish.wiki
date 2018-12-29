@@ -15,6 +15,6 @@ Requirements:
 | :-----------| :-------: | :--------|
 | Android back - button| Dish 1 (From Dish 1)| None |
 | Android back - button| Dish 4 (From Dish 4)| None |
-| Save - button| Dish 3  (if dish name is unique)  | Dish name and dish descr |
-| Save - button| Dish warning 1  (if dish name already exists)  | Dish name and dish descr |
+| Save - button| Dish 3  (if dish name is unique) | Dish name and dish descr |
+| Save - button| Hint with error text (if dish name already exists) | Dish name and dish descr |
 | BackArrow - button| Dish 1 |  None |
