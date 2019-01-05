@@ -13,11 +13,10 @@ Requirements:
 
 | Selected Element| Navigate to| Pass data to next screen|
 | :-----------| :-------: | :--------|
-| Android back - button| Dish 1 (From Dish 1)| None |
-| Android back - button| Dish 4 (From Dish 4)| None |
+| Android back - button| Dish 4 | None |
 | Save - button| Dish 3  (if dish name is unique) | Dish name and dish descr |
 | Save - button| Hint with error text (if dish name already exists) | Dish name and dish descr |
-| BackArrow - button| Dish 1 |  None |
+| BackArrow - button| Dish 4 |  None |
 
 Additional description:
 For dish name field was added char calc element, please have a look below.
