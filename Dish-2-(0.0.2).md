@@ -6,8 +6,10 @@ Link to design:
 https://marvelapp.com/aaiee8h/screen/51115162/handoff
 
 Requirements:
-1. Dish description should have a limit for input 120 symbols. A description can be empty.
-2. Dish name should have a limit for input 30 symbols. A name cannot be empty.
+1. Dish description should have limit for input 120 symbols.
+2. Dish name should have limit for input 30 symbols. 
+3. Name cannot be empty, button Save should be disabled
+4. Description can be empty.
 
 ## Navigation
 
