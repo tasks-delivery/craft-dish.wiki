@@ -5,18 +5,14 @@
 Link to design:
 https://marvelapp.com/aaiee8h/screen/52328106/handoff
 
-Requirements:
-1. Dish description should have limit for input 120 symbols.
-2. Dish name should have limit for input 30 symbols. 
-3. Name cannot be empty, button Save should be disabled
-4. Description can be empty.
+## Navigation
 
 ## Navigation
 
 | Selected Element| Navigate to| Pass data to next screen|
 | :-----------| :-------: | :--------|
-| Android back - button| Dish 6 | Dish data not saved |
-| Back - arrow| Dish 6 |  Dish data not saved |
-| Make photo- button| Dish 5 | None |
-| Delete - button| Dish warning 1 | None |
-| Save - button| Dish 8 |  Dish data saved |
+| Android back - button| Dish 6 | Dish data without photo |
+| Done - button| Dish 6 |  Dish data with photo |
+
+Requirements:
+https://github.com/tasks-delivery/craft-dish/wiki/Dish-8-(0.0.8)
