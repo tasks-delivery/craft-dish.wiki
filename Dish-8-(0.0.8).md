@@ -13,6 +13,3 @@ https://marvelapp.com/aaiee8h/screen/52328106/handoff
 | :-----------| :-------: | :--------|
 | Android back - button| Dish 6 | Dish data without photo |
 | Done - button| Dish 6 |  Dish data with photo |
-
-Requirements:
-https://github.com/tasks-delivery/craft-dish/wiki/Dish-8-(0.0.8)
