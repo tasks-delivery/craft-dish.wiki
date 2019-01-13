@@ -1,6 +1,6 @@
 # Dish 0.0.7
 
-![default](https://user-images.githubusercontent.com/25455982/51084084-65321f80-1735-11e9-8595-3824c350c6d3.png) ![default](https://user-images.githubusercontent.com/25455982/51084093-9dd1f900-1735-11e9-88ea-2d27ee8aa974.png)
+![default](https://user-images.githubusercontent.com/25455982/51084251-927fcd00-1737-11e9-8145-f77b022b6dc2.png) ![default](https://user-images.githubusercontent.com/25455982/51084249-88f66500-1737-11e9-96c1-0542c293cc1c.png)
 
 Link to design:
 https://marvelapp.com/aaiee8h/screen/52327701/handoff
