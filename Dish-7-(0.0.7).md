@@ -19,4 +19,4 @@ Requirements:
 | Back - arrow| Dish 6 |  Dish data not saved |
 | Make photo- button| Dish 5 | None |
 | Delete - button| Dish warning 1 | None |
-| Save - button| Dish 6 |  Dish data saved |
+| Save - button| Dish 8 |  Dish data saved |
