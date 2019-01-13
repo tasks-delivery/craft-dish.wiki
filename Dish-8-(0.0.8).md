@@ -11,5 +11,5 @@ https://marvelapp.com/aaiee8h/screen/52328106/handoff
 
 | Selected Element| Navigate to| Pass data to next screen|
 | :-----------| :-------: | :--------|
-| Android back - button| Dish 6 | Dish data without photo |
-| Done - button| Dish 6 |  Dish data with photo |
+| Android back - button| Dish 6 | Dish data |
+| Done - button| Dish 6 |  Dish data |
