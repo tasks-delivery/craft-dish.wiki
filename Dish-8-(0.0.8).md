@@ -7,8 +7,6 @@ https://marvelapp.com/aaiee8h/screen/52328106/handoff
 
 ## Navigation
 
-## Navigation
-
 | Selected Element| Navigate to| Pass data to next screen|
 | :-----------| :-------: | :--------|
 | Android back - button| Dish 6 | Dish data |
