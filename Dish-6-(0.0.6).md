@@ -12,5 +12,5 @@ https://marvelapp.com/aaiee8h/screen/51119843/handoff
 | Android back - button| Dish 4 | Navigation property |
 | Back - arrow| Dish 4 | Navigation property |
 | Edit- icon| Dish 7| Dish data |
-| Add ingredient to dish '+' - icon| Dish 4 | Navigation property, dish data |
-| Remove ingredient from dish '-' - icon| Dish 4 | Navigation property, dish data |
+| Add ingredient to dish '+' - icon| Ingredient 1 | Navigation property, dish data |
+| Remove ingredient from dish '-' - icon| Ingredient 1 | Navigation property, dish data |
