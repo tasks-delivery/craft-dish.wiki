@@ -13,4 +13,5 @@ https://marvelapp.com/aaiee8h/screen/51118279/handoff
 | Back - arrow| Dish 4 (From dish 3 )|  Dish data without photo |
 | Photo - icon| Camera | None |
 | Share - icon| Photo storage |  None |
-| Save - button| Dish 4 |  Dish data with photo |
+| Save - button| Dish 4 (if from Dish 3) |  Dish data with photo |
+| Save - button| Dish 7 (if from Dish 7) |  Dish data with photo |
