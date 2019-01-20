@@ -10,6 +10,7 @@ Requirements:
 2. Dish name should have limit for input 30 symbols. 
 3. Name cannot be empty, button Save should be disabled
 4. Description can be empty.
+5. Dish name cannot contains only spaces.
 
 ## Navigation
 
