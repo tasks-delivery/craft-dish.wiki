@@ -2,7 +2,10 @@
 
 Requirements:
 1. Dish description should be displayed below dish name
-2. Photo of dish should be displayed to the left from the dish.
+2. Photo of a dish should be displayed to the left from the dish.
+3. Search of a dish should be performed by context.
+For example, we have two dishes with names 'test', 'best' if a search request 'e' as a result dishes with names 'test', 'best' should be visible.
+4. List with all dishes should be visible by clicking 'Close search' button. (We reset search filter)
 
 ![default](https://user-images.githubusercontent.com/25455982/49341992-e6da5c00-f665-11e8-9e1a-e440c092feed.png) ![default](https://user-images.githubusercontent.com/25455982/49341989-d9bd6d00-f665-11e8-94e1-fcd4290b0802.png)
 
@@ -18,3 +21,4 @@ https://marvelapp.com/aaiee8h/screen/51117196/handoff
 | Back - arrow| Dish 1 |  None |
 | Selected dish - item| Dish 6 |  Dish data, Ingredient data|
 | Search - button| Dish 4 with search field in tabbar |  None|
+| Close search - button| Dish 4 without search field in tabbar |  None|
