@@ -9,8 +9,10 @@ https://marvelapp.com/aaiee8h/screen/51118279/handoff
 
 | Selected Element| Navigate to| Pass data to next screen|
 | :-----------| :-------: | :--------|
-| Android back - button| Dish 4 (From dish 3)| Dish data without photo |
-| Back - arrow| Dish 4 (From dish 3 )|  Dish data without photo |
+| Android back - button| Dish 3 (From dish 3)| Dish data without photo |
+| Back - arrow| Dish 3 (From dish 3 )|  Dish data without photo |
+| Android back - button| Dish 7 (From dish 7)| Dish data without photo |
+| Back - arrow| Dish 7 (From dish 7 )|  Dish data without photo |
 | Photo - icon| Camera | None |
 | Share - icon| Photo storage |  None |
 | Save - button| Dish 4 (if from Dish 3) |  Dish data with photo |
