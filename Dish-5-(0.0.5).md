@@ -17,3 +17,9 @@ https://marvelapp.com/aaiee8h/screen/51118279/handoff
 | Share - icon| Photo storage |  None |
 | Save - button| Dish 4 (if from Dish 3) |  Dish data with photo |
 | Save - button| Dish 7 (if from Dish 7) |  Dish data with photo |
+
+# Additional description
+
+Share icon updated according to issue
+
+![default](https://user-images.githubusercontent.com/25455982/52536569-5dce5800-2d6d-11e9-833f-68cb060701f1.png)
