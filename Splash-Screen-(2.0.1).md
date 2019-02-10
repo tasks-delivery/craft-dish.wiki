@@ -1,6 +1,6 @@
 # Splash Screen 2.0.1
 
-![default](https://user-images.githubusercontent.com/25455982/49761820-1bd75600-fcd9-11e8-9765-6e06fe605ec1.png) ![default](https://user-images.githubusercontent.com/25455982/49761795-0d893a00-fcd9-11e8-932e-53d8817444bf.png)
+![default](https://user-images.githubusercontent.com/25455982/52537671-5eb9b680-2d7a-11e9-9b64-270e02b69913.png)
 
 Link to design:
 https://marvelapp.com/aaiee8h/screen/51456883/handoff
