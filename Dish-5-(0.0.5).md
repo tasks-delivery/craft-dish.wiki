@@ -20,6 +20,6 @@ https://marvelapp.com/aaiee8h/screen/51118279/handoff
 
 # Additional description
 
-Share icon updated according to issue
+Share icon updated according to issue https://github.com/tasks-delivery/craft-dish/issues/117
 
 ![default](https://user-images.githubusercontent.com/25455982/52536569-5dce5800-2d6d-11e9-833f-68cb060701f1.png)
