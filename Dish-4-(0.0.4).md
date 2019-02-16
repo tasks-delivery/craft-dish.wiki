@@ -9,6 +9,9 @@ For example, we have two dishes with names 'test', 'best' if a search request 'e
 
 ![default](https://user-images.githubusercontent.com/25455982/49341992-e6da5c00-f665-11e8-9e1a-e440c092feed.png) ![default](https://user-images.githubusercontent.com/25455982/49341989-d9bd6d00-f665-11e8-94e1-fcd4290b0802.png)
 
+- Dish name is cut off, if it exceeds one line, the description of a dish is cut off if it is over two lines
+![default](https://user-images.githubusercontent.com/25455982/52905547-cffedb00-324c-11e9-8ca5-1f107ca75adc.png)
+
 Link to design:
 https://marvelapp.com/aaiee8h/screen/51117196/handoff
 
