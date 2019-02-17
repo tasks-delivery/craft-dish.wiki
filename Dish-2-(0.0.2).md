@@ -8,9 +8,8 @@ https://marvelapp.com/aaiee8h/screen/51115162/handoff
 Requirements:
 1. Dish description should have limit for input 120 symbols.
 2. Dish name should have limit for input 30 symbols. 
-3. Name cannot be empty, button Save should be disabled
+3. Dish Name cannot be empty, warning message 'Dish name cannot be empty or contain only spaces' should be visible
 4. Description can be empty.
-5. Dish name cannot contains only spaces.
 
 ## Navigation
 
