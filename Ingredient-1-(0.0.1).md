@@ -1,7 +1,7 @@
 # Ingredient 0.0.1
 
 Requirements:
-1. Ingredient weight should be displayed below dish name
+1. Ingredient weight should be displayed below ingredient name
 
 ![default](https://user-images.githubusercontent.com/25455982/51084551-b0036580-173c-11e9-90c4-929fea93072a.png) ![default](https://user-images.githubusercontent.com/25455982/51084545-a5e16700-173c-11e9-8f01-7e84e3c0deff.png)
 
