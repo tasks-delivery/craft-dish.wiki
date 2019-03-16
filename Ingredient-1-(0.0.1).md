@@ -2,8 +2,12 @@
 
 Requirements:
 1. Ingredient weight should be displayed below ingredient name
+2. It is possible to select several ingredients in a list
 
 ![default](https://user-images.githubusercontent.com/25455982/51084551-b0036580-173c-11e9-90c4-929fea93072a.png) ![default](https://user-images.githubusercontent.com/25455982/51084545-a5e16700-173c-11e9-8f01-7e84e3c0deff.png)
+
+![default](https://user-images.githubusercontent.com/25455982/52737224-dbe46600-2fdc-11e9-996c-9aaa9d9808cb.png)
+
 
 Link to design:
 https://marvelapp.com/aaiee8h/screen/52328289/handoff
