@@ -18,7 +18,7 @@ https://marvelapp.com/aaiee8h/screen/52328289/handoff
 
 | Selected Element| Navigate to| Pass data to next screen|
 | :-----------| :-------: | :--------|
-| Android back - button| Dish 1| None |
+| Android back - button| Dish 1| Navigation property|
 | Add ingredient '+' - button| Ingredient 2  | Navigation property |
-| Back - arrow| Dish 1 |  None |
-| Search - button| Ingredient 1 with search field in tabbar |  None|
+| Back - arrow| Dish 1 |  Navigation property|
+| Search - button| Ingredient 1 with search field in tabbar |  Navigation property|
