@@ -1,6 +1,6 @@
 # Dish 0.0.7
 
-![](http://prntscr.com/t4gmj4)
+![default](http://prntscr.com/t4gmj4)
 
 Validation hint if dish already exists. The same format of hint for message 'Dish name cannot be empty or contain only spaces'
 
