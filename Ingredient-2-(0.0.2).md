@@ -17,6 +17,6 @@ https://marvelapp.com/aaiee8h/screen/54076937/handoff
 
 | Selected Element| Navigate to| Pass data to next screen|
 | :-----------| :-------: | :--------|
-| Android back - button| Ingredient 1 | None |
-| Back - arrow| Ingredient 1 |  None |
-| Save - button| Ingredient 1 |  None|
+| Android back - button| Ingredient 1 | Navigation property|
+| Back - arrow| Ingredient 1 |  Navigation property|
+| Save - button| Ingredient 1 |  Navigation property|
